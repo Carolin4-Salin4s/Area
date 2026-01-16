@@ -7,5 +7,12 @@ public class area{
         final double PI = 3.14;
         double radio, area;
 
+        System.out.println("INGRESA EL RADIO DEL CIRCULO: ");
+        radio = new sc.nextDouble();
+
+        
+
+
+
     }
 }
