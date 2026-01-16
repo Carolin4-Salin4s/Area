@@ -10,6 +10,7 @@ public class area{
         System.out.println("INGRESA EL RADIO DEL CIRCULO: ");
         radio = new sc.nextDouble();
 
+        area = PI*(radio*radio);
         
 
 
