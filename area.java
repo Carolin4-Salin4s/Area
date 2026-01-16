@@ -1,0 +1,11 @@
+import java.util.Sacanner;
+
+public class area{
+    public static void main(String[] args){
+        Scanner sc = new Sacanner (System.in);
+
+        final double PI = 3.14;
+        double radio, area;
+
+    }
+}
