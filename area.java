@@ -11,7 +11,8 @@ public class area{
         radio = new sc.nextDouble();
 
         area = PI*(radio*radio);
-        
+
+        System.out.println("EL AREA DEL CIRCULO ES: "+radio);
 
 
 
